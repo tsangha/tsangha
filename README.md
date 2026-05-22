@@ -4,7 +4,7 @@
 
 ---
 
-- [athena](https://github.com/tsangha/athena) — A retrieval experiment over a corpus of public-domain texts.
+- [athena](https://github.com/tsangha/athena) — A large database of public-domain texts, indexed for semantic search and retrieval.
 - [spinoza](https://github.com/tsangha/spinoza) — A visual explorer for the 514 propositions of Spinoza's *Ethics*.
 - [trmnl-rs](https://github.com/tsangha/trmnl-rs) — A BYOS framework for TRMNL e-ink displays, in Rust.
 - [genviz-rs](https://github.com/tsangha/genviz-rs) — A unified Rust library for AI image and video generation across providers.
